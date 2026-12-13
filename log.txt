@@ -1,50 +1,71 @@
-2026/12/12 03:57:52 ==========================================
-2026/12/12 03:57:52 GitHub Follow/Unfollow Bot - 2026-12-12 03:57:52
-2026/12/12 03:57:52 ==========================================
-2026/12/12 03:57:53 Total Followers: 459
-2026/12/12 03:57:53 Total Following: 444
-2026/12/12 03:57:53 Need to follow back: 16
-2026/12/12 03:57:53 Need to unfollow: 1
-2026/12/12 03:57:53 ------------------------------------------
-2026/12/12 03:57:53 Need to follow back (followers you don't follow): 16
-2026/12/12 03:57:53 pawerrx
-2026/12/12 03:57:53 dottedcorpse
-2026/12/12 03:57:53 HeavenlyDesires
-2026/12/12 03:57:53 3xtroy
-2026/12/12 03:57:53 drydenmitchell
-2026/12/12 03:57:53 cosmospice
-2026/12/12 03:57:53 White-Le0pard
-2026/12/12 03:57:53 bookofvengeance
-2026/12/12 03:57:53 sphinxzerd
-2026/12/12 03:57:53 cyanile
-2026/12/12 03:57:53 REVOLV1NG
-2026/12/12 03:57:53 BERDLYY
-2026/12/12 03:57:53 WElRD0
-2026/12/12 03:57:53 AngelofDarknessm
-2026/12/12 03:57:53 cchongming
-2026/12/12 03:57:53 sendpm
-2026/12/12 03:57:53 ------------------------------------------
-2026/12/12 03:57:53 Need to unfollow (following you don't follow back): 1
-2026/12/12 03:57:53 maile456
-2026/12/12 03:57:53 ------------------------------------------
-2026/12/12 03:57:53 Following back: pawerrx
-2026/12/12 03:57:58 Following back: dottedcorpse
-2026/12/12 03:58:02 Following back: HeavenlyDesires
-2026/12/12 03:58:06 Following back: 3xtroy
-2026/12/12 03:58:10 Following back: drydenmitchell
-2026/12/12 03:58:14 Following back: cosmospice
-2026/12/12 03:58:18 Following back: White-Le0pard
-2026/12/12 03:58:23 Following back: bookofvengeance
-2026/12/12 03:58:27 Following back: sphinxzerd
-2026/12/12 03:58:31 Following back: cyanile
-2026/12/12 03:58:35 Following back: REVOLV1NG
-2026/12/12 03:58:39 Following back: BERDLYY
-2026/12/12 03:58:43 Following back: WElRD0
-2026/12/12 03:58:47 Following back: AngelofDarknessm
-2026/12/12 03:58:52 Following back: cchongming
-2026/12/12 03:58:56 Following back: sendpm
-2026/12/12 03:59:00 ------------------------------------------
-2026/12/12 03:59:00 Unfollowing: maile456
-Generated on: Sat Dec 12 03:59:04 UTC 2026
+2026/12/13 02:33:43 ==========================================
+2026/12/13 02:33:43 GitHub Follow/Unfollow Bot - 2026-12-13 02:33:43
+2026/12/13 02:33:43 ==========================================
+2026/12/13 02:33:45 Total Followers: 469
+2026/12/13 02:33:45 Total Following: 444
+2026/12/13 02:33:45 Need to follow back: 26
+2026/12/13 02:33:45 Need to unfollow: 1
+2026/12/13 02:33:45 ------------------------------------------
+2026/12/13 02:33:45 Need to follow back (followers you don't follow): 26
+2026/12/13 02:33:45 pawerrx
+2026/12/13 02:33:45 Maceta1994
+2026/12/13 02:33:45 killauxy
+2026/12/13 02:33:45 Sherifhossameldin
+2026/12/13 02:33:45 SarahSMR
+2026/12/13 02:33:45 keen9955
+2026/12/13 02:33:45 jamdeoa
+2026/12/13 02:33:45 dottedcorpse
+2026/12/13 02:33:45 RainerFuhrmann
+2026/12/13 02:33:45 Susovanbb
+2026/12/13 02:33:45 Iannnmx
+2026/12/13 02:33:45 chadimohammed
+2026/12/13 02:33:45 HeavenlyDesires
+2026/12/13 02:33:45 3xtroy
+2026/12/13 02:33:45 drydenmitchell
+2026/12/13 02:33:45 thywalsol
+2026/12/13 02:33:45 cosmospice
+2026/12/13 02:33:45 White-Le0pard
+2026/12/13 02:33:45 bookofvengeance
+2026/12/13 02:33:45 sphinxzerd
+2026/12/13 02:33:45 cyanile
+2026/12/13 02:33:45 REVOLV1NG
+2026/12/13 02:33:45 BERDLYY
+2026/12/13 02:33:45 WElRD0
+2026/12/13 02:33:45 AngelofDarknessm
+2026/12/13 02:33:45 cchongming
+2026/12/13 02:33:45 ------------------------------------------
+2026/12/13 02:33:45 Need to unfollow (following you don't follow back): 1
+2026/12/13 02:33:45 dovvnloading
+2026/12/13 02:33:45 ------------------------------------------
+2026/12/13 02:33:45 Following back: pawerrx
+2026/12/13 02:33:49 Following back: Maceta1994
+2026/12/13 02:33:53 Following back: killauxy
+2026/12/13 02:33:57 Following back: Sherifhossameldin
+2026/12/13 02:34:02 Following back: SarahSMR
+2026/12/13 02:34:06 Following back: keen9955
+2026/12/13 02:34:10 Following back: jamdeoa
+2026/12/13 02:34:14 Following back: dottedcorpse
+2026/12/13 02:34:18 Following back: RainerFuhrmann
+2026/12/13 02:34:22 Following back: Susovanbb
+2026/12/13 02:34:26 Following back: Iannnmx
+2026/12/13 02:34:31 Following back: chadimohammed
+2026/12/13 02:34:35 Following back: HeavenlyDesires
+2026/12/13 02:34:39 Following back: 3xtroy
+2026/12/13 02:34:43 Following back: drydenmitchell
+2026/12/13 02:34:47 Following back: thywalsol
+2026/12/13 02:34:51 Following back: cosmospice
+2026/12/13 02:34:56 Following back: White-Le0pard
+2026/12/13 02:35:00 Following back: bookofvengeance
+2026/12/13 02:35:04 Following back: sphinxzerd
+2026/12/13 02:35:08 Following back: cyanile
+2026/12/13 02:35:12 Following back: REVOLV1NG
+2026/12/13 02:35:16 Following back: BERDLYY
+2026/12/13 02:35:20 Following back: WElRD0
+2026/12/13 02:35:24 Following back: AngelofDarknessm
+2026/12/13 02:35:29 Reached max follow limit (25), skipping remaining 1 users
+2026/12/13 02:35:29 Total followers to follow back: 26 (will process 25, skip 1)
+2026/12/13 02:35:29 ------------------------------------------
+2026/12/13 02:35:29 Unfollowing: dovvnloading
+Generated on: Sun Dec 13 02:35:33 UTC 2026
 Repository: szuryuu/gha-follow-unfollow
-Commit: ac5178e2d2e940b542df98809a2e4bfa9f982b6d
+Commit: 04c23d1b408ad66e9156b51bfb749540b405466c
